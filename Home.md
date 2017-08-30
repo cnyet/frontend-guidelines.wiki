@@ -1,1 +1,1 @@
-# Welcome to the frontend-devTool wiki!
+# Welcome to the frontend-guideline wiki!
